@@ -76,7 +76,6 @@
 				<extensions>true</extensions>
 				<configuration>
 					<instructions>
-						#literal()
 						<Bundle-SymbolicName>${bundle.symbolicName}</Bundle-SymbolicName>
 						<Bundle-Version>${project.version}</Bundle-Version>
 						<Export-Package>${bundle.namespace}</Export-Package>
@@ -84,7 +83,6 @@
 						<Bundle-Activator>${bundle.namespace}.internal.CyActivator</Bundle-Activator>
 						<Embed-Dependency>guava</Embed-Dependency>
 						<Embed-Transitive>true</Embed-Transitive>
-						#end
 					</instructions>
 				</configuration>
 			</plugin>
@@ -138,7 +136,6 @@
 
 	<!-- Dependencies needed to compile this project. -->
 	<dependencies>
-		#literal()
 		<!-- Cytoscape API dependencies, provided by Cytoscape at runtime -->
 		<dependency>
 			<groupId>org.cytoscape</groupId>
@@ -214,7 +211,6 @@
 			<type>test-jar</type>
 			<scope>test</scope>
 		</dependency>
-		#end
 	</dependencies>
 
 </project>
